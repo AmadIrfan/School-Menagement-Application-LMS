@@ -10,7 +10,7 @@ A comprehensive school management dashboard built with Next.js and TypeScript, d
 - **Customizable Components**: Reusable UI components, such as `IconButton` and general forms, for consistent styling and improved maintainability.
 - **Error Handling**: Zod validation for form fields, centralizing error handling for enhanced user feedback.
 - **API Integration**: Real-time data fetching from backend endpoints, with `/list/teachers` as a primary data source for teachers' information.
-  
+
 ## Tech Stack
 
 - **React** with **TypeScript** for a robust and type-safe front-end experience.
@@ -18,24 +18,48 @@ A comprehensive school management dashboard built with Next.js and TypeScript, d
 - **Zod** for form validation, ensuring accurate user input and error management.
 - **ESLint** with custom configurations, including disabled `@typescript-eslint/no-explicit-any` rule for flexibility.
 
+## Pictures
+
+![picture 1](public/smd_p1.png)
+
+![picture 2](public/thumbnail.png)
+
+![picture 3](public/s1.png)
+
+![picture 4](public/s2.png)
+
+![picture 5](public/s3.png)
+
+![picture 6](public/s4.png)
+
+![picture 7](public/s5.png)
+
+![picture 8](public/s6.png)
+
 ## Installation
 
 1. Clone the repository:
-    ```bash
-    
-    ```
+
+   ```bash
+   git clone https://github.com/AmadIrfan/School-Menagement-Application-LMS.git
+   ```
+
 2. Navigate to the project directory:
-    ```bash
-    cd School-Dashboard
-    ```
+
+   ```bash
+   cd School-Dashboard
+   ```
+
 3. Install dependencies:
-    ```bash
-    npm install
-    ```
+
+   ```bash
+   npm install
+   ```
+
 4. Start the development server:
-    ```bash
-    npm start
-    ```
+   ```bash
+   npm start
+   ```
 
 ## Usage
 
